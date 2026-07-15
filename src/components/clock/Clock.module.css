@@ -1,0 +1,49 @@
+.clockContainer {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+  background-color: rgba(253, 251, 193, 0.5);
+  border: 1px solid #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  display: block;            /* Mudado para block para ajudar na centralização */
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-sizing: border-box;
+  
+  /* Mantém o mesmo design da foto na tela cheia */
+  width: 90%;
+  max-width: 900px;          /* Mesma largura máxima do accordion para alinhar ambos */
+  margin: 40px auto 20px auto; 
+  padding: 20px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.time {
+  font-size: 48px;
+  color: #000000;
+  font-weight: bold;
+}
+
+/* Ajuste proporcional para celulares (718px) */
+@media screen and (max-width: 718px) {
+  .clockContainer {
+    width: 90%;              /* Mantém descolado da borda do celular */
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 20px;         /* Diminui levemente para não estourar */
+  }
+
+  .time {
+    font-size: 38px;         /* Diminui proporcionalmente mantendo o destaque */
+  }
+}
