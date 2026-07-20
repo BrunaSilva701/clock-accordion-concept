@@ -22,7 +22,9 @@
 - Isso não permite a visualização em hot reload, precisa atualizar o código com o biuld
 
 ## Pré-visualização
+<kbd>
 <img src="./src/assets/visualizacao1.png" alt="pré-visulização do site" width="550px" />
+</kbd>
 
 ## Figma
 <img src="./src/assets/Group 1.png" alt="pré-visulização do site" width="440px" />
